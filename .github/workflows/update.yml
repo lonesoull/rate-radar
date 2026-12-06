@@ -1,0 +1,37 @@
+name: Update data
+
+on:
+  schedule:
+    - cron: "37 16 * * 1-5"   # weekdays 16:37 UTC, after the ECB publishes (~16:00 CET)
+  workflow_dispatch: {}        # "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write   # commit the new data
+  issues: write     # open an issue when there's an alert (GitHub emails you)
+
+concurrency: update-data
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run tests
+        run: python -m unittest -v
+      - name: Run pipeline
+        run: python -m pipeline.run
+      - name: Commit updated data
+        run: |
+          git config user.name "rate-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Data update $(date -u +%Y-%m-%d)"
+          git push
+      - name: Open an issue for new alerts
+        if: hashFiles('data/new_alerts.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "Rate alert $(date -u +%Y-%m-%d)" --body-file data/new_alerts.md

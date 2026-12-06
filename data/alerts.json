@@ -1,0 +1,16 @@
+[
+ {
+  "date": "2026-12-04",
+  "currency": "AUD",
+  "kind": "big_move",
+  "change_pct": -1.52,
+  "message": "AUD is 1.52% weaker against INR over the last 5 trading days (now ₹61.07)."
+ },
+ {
+  "date": "2026-12-04",
+  "currency": "EUR",
+  "kind": "low",
+  "change_pct": null,
+  "message": "EUR/INR hit a 52-week low: ₹100.43."
+ }
+]

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rate Radar | Rupee vs USD, GBP, AUD &amp; EUR, updated daily</title>
+<meta name="description" content="Live dashboard tracking the Indian rupee against the US dollar, pound, Australian dollar and euro, plus inflation in the US, UK, Australia and India. Updated automatically every weekday.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-row">
+    <div class="brand"><img src="assets/favicon.svg" alt="" width="30" height="30"><span><b>Rate Radar</b> <span class="by">by Northlane Studio</span></span></div>
+    <button id="theme" class="ghost" type="button" aria-label="Toggle dark mode">Dark mode</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro">
+    <h1>What is your foreign invoice worth in rupees today?</h1>
+    <p class="sub">Daily European Central Bank reference rates for the rupee against the US dollar, pound, Australian dollar and euro, with inflation in all four markets. The data updates itself every weekday. <span id="updated" class="muted"></span></p>
+  </section>
+
+  <section aria-labelledby="kpi-h">
+    <h2 id="kpi-h" class="visually-hidden">Latest rates</h2>
+    <div id="kpis" class="kpis"></div>
+    <p class="note">A higher number means the foreign currency buys more rupees, which is good news if you're paid in that currency.</p>
+  </section>
+
+  <div class="filters" role="group" aria-label="Filters">
+    <div class="seg" id="ranges" role="radiogroup" aria-label="Date range"></div>
+    <label class="select">Currency
+      <select id="currency"></select>
+    </label>
+  </div>
+
+  <section class="card">
+    <div class="card-head"><h2 id="main-title">Rupees per 1 USD</h2><p class="muted" id="main-sub"></p></div>
+    <div id="chart-main" class="chart" role="img"></div>
+    <details><summary>Show as table</summary><div class="table-wrap" id="table-main"></div></details>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><h2>Which currency moved most?</h2><p class="muted">Each currency's rupee value indexed to 100 at the start of the selected range. Above 100 means it got stronger against the rupee.</p></div>
+    <div id="legend-index" class="legend"></div>
+    <div id="chart-index" class="chart" role="img"></div>
+    <details><summary>Show as table</summary><div class="table-wrap" id="table-index"></div></details>
+  </section>
+
+  <div class="two">
+    <section class="card">
+      <div class="card-head"><h2>Invoice converter</h2><p class="muted">See how timing changes what you receive.</p></div>
+      <form id="conv" class="conv" onsubmit="return false">
+        <label>Amount <input id="amt" type="number" min="0" step="any" value="1000" inputmode="decimal"></label>
+        <label>Currency <select id="conv-cur"></select></label>
+      </form>
+      <table class="conv-out" id="conv-out"></table>
+      <p class="note">Reference rates only. Banks and payment platforms add their own margin and fees.</p>
+    </section>
+    <section class="card">
+      <div class="card-head"><h2>Alerts</h2><p class="muted" id="alert-rule"></p></div>
+      <ul id="alerts" class="alerts"></ul>
+    </section>
+  </div>
+
+  <section class="card">
+    <div class="card-head"><h2>Inflation, consumer prices (annual %)</h2><p class="muted">World Bank annual data. Not affected by the date filter above.</p></div>
+    <div id="legend-inf" class="legend"></div>
+    <div id="chart-inf" class="chart" role="img"></div>
+    <details><summary>Show as table</summary><div class="table-wrap" id="table-inf"></div></details>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><h2>Data &amp; quality</h2></div>
+    <div id="quality" class="quality"></div>
+    <p class="note">Download the raw data: <a href="data/fx_daily.csv">fx_daily.csv</a> · <a href="data/inflation.csv">inflation.csv</a> · <a href="data/dashboard.json">dashboard.json</a>. Sources: <a href="https://frankfurter.dev">Frankfurter</a> (European Central Bank reference rates) and the <a href="https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG">World Bank</a>. For information only. This isn't financial advice or a trading rate.</p>
+  </section>
+</main>
+
+<footer class="wrap foot">Built by <a href="https://northlane-studio.vercel.app">Northlane Studio</a>: automated data pipelines and dashboards for small businesses. <a href="https://github.com/lonesoull/rate-radar">Source code</a>.</footer>
+<div id="tip" class="tip" role="status" aria-live="polite" hidden></div>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
