@@ -1,5 +1,7 @@
 # Rate Radar
 
+**Live: https://rate-radar-lilac.vercel.app**
+
 **A live dashboard for the Indian rupee against the US dollar, British pound, Australian dollar and euro, with inflation in all four markets. It updates itself every weekday.**
 
 Built by [Northlane Studio](https://northlanestudio.netlify.app) as a portfolio project: an automated data pipeline, data-quality checks, alerts and an interactive dashboard, all running for free.

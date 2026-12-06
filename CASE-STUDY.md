@@ -1,7 +1,7 @@
 # Case study: Rate Radar, an automated currency and inflation dashboard
 
 **Type:** Studio project (portfolio) · **Built by:** Northlane Studio
-**Live:** [dashboard link] · **Code:** github.com/lonesoull/rate-radar
+**Live:** https://rate-radar-lilac.vercel.app · **Code:** github.com/lonesoull/rate-radar
 
 ## The problem
 Freelancers, exporters and small businesses that invoice in US dollars, pounds, Australian dollars or euros are paid in rupees. Their income moves with the exchange rate, but checking rates by hand is tedious and easy to forget, and nobody notices a big move until after the invoice has been paid.
