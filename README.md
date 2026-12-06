@@ -2,7 +2,7 @@
 
 **A live dashboard for the Indian rupee against the US dollar, British pound, Australian dollar and euro, with inflation in all four markets. It updates itself every weekday.**
 
-Built by [Northlane Studio](https://northlane-studio.vercel.app) as a portfolio project: an automated data pipeline, data-quality checks, alerts and an interactive dashboard, all running for free.
+Built by [Northlane Studio](https://northlanestudio.netlify.app) as a portfolio project: an automated data pipeline, data-quality checks, alerts and an interactive dashboard, all running for free.
 
 ## What it does
 - **Extract:** downloads daily ECB reference rates (via [Frankfurter](https://frankfurter.dev)) and annual inflation (via the [World Bank API](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG)).
