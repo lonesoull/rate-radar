@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-08",
+  "currency": "EUR",
+  "kind": "low",
+  "change_pct": null,
+  "message": "EUR/INR hit a 52-week low: ₹100.37."
+ },
+ {
   "date": "2026-12-04",
   "currency": "AUD",
   "kind": "big_move",
