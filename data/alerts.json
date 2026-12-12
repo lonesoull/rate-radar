@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-11",
+  "currency": "GBP",
+  "kind": "low",
+  "change_pct": null,
+  "message": "GBP/INR hit a 52-week low: ₹119.75."
+ },
+ {
+  "date": "2026-12-11",
+  "currency": "EUR",
+  "kind": "low",
+  "change_pct": null,
+  "message": "EUR/INR hit a 52-week low: ₹100.00."
+ },
+ {
   "date": "2026-12-08",
   "currency": "EUR",
   "kind": "low",
