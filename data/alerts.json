@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-17",
+  "currency": "GBP",
+  "kind": "big_move",
+  "change_pct": -2.34,
+  "message": "GBP is 2.34% weaker against INR over the last 5 trading days (now ₹117.90)."
+ },
+ {
+  "date": "2026-12-17",
+  "currency": "AUD",
+  "kind": "big_move",
+  "change_pct": -2.69,
+  "message": "AUD is 2.69% weaker against INR over the last 5 trading days (now ₹59.44)."
+ },
+ {
+  "date": "2026-12-17",
+  "currency": "EUR",
+  "kind": "big_move",
+  "change_pct": -1.83,
+  "message": "EUR is 1.83% weaker against INR over the last 5 trading days (now ₹98.86)."
+ },
+ {
   "date": "2026-12-16",
   "currency": "GBP",
   "kind": "big_move",
