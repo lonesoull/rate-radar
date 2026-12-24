@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T21:30:00Z",
+ "generated_at": "2026-12-24T21:26:57Z",
  "currencies": [
   "USD",
   "GBP",
@@ -14,36 +14,36 @@
  },
  "summary": {
   "USD": {
-   "latest": 92.8419,
-   "date": "2026-12-23",
-   "change_1d": 0.05,
-   "change_5d": 0.81,
-   "change_30d": -0.08,
-   "change_1y": 3.39
+   "latest": 92.8936,
+   "date": "2026-12-24",
+   "change_1d": 0.06,
+   "change_5d": 0.65,
+   "change_30d": 0.72,
+   "change_1y": 3.36
   },
   "GBP": {
-   "latest": 118.489,
-   "date": "2026-12-23",
-   "change_1d": -0.13,
-   "change_5d": 0.83,
-   "change_30d": -2.64,
-   "change_1y": -2.23
+   "latest": 118.6718,
+   "date": "2026-12-24",
+   "change_1d": 0.15,
+   "change_5d": 0.65,
+   "change_30d": -1.48,
+   "change_1y": -1.94
   },
   "AUD": {
-   "latest": 60.3136,
-   "date": "2026-12-23",
-   "change_1d": 0.07,
-   "change_5d": 2.32,
-   "change_30d": -2.27,
-   "change_1y": 0.22
+   "latest": 60.5364,
+   "date": "2026-12-24",
+   "change_1d": 0.37,
+   "change_5d": 1.84,
+   "change_30d": -0.1,
+   "change_1y": 0.79
   },
   "EUR": {
-   "latest": 99.1375,
-   "date": "2026-12-23",
-   "change_1d": -0.06,
-   "change_5d": 0.57,
-   "change_30d": -2.68,
-   "change_1y": -6.1
+   "latest": 99.3542,
+   "date": "2026-12-24",
+   "change_1d": 0.22,
+   "change_5d": 0.5,
+   "change_30d": -1.49,
+   "change_1y": -5.91
   }
  },
  "fx": {
@@ -6179,6 +6179,10 @@
    [
     "2026-12-23",
     92.8419
+   ],
+   [
+    "2026-12-24",
+    92.8936
    ]
   ],
   "GBP": [
@@ -12313,6 +12317,10 @@
    [
     "2026-12-23",
     118.489
+   ],
+   [
+    "2026-12-24",
+    118.6718
    ]
   ],
   "AUD": [
@@ -18447,6 +18455,10 @@
    [
     "2026-12-23",
     60.3136
+   ],
+   [
+    "2026-12-24",
+    60.5364
    ]
   ],
   "EUR": [
@@ -24581,6 +24593,10 @@
    [
     "2026-12-23",
     99.1375
+   ],
+   [
+    "2026-12-24",
+    99.3542
    ]
   ]
  },
@@ -24903,6 +24919,13 @@
  ],
  "alerts": [
   {
+   "date": "2026-12-24",
+   "currency": "AUD",
+   "kind": "big_move",
+   "change_pct": 1.84,
+   "message": "AUD is 1.84% stronger against INR over the last 5 trading days (now ₹60.54)."
+  },
+  {
    "date": "2026-12-23",
    "currency": "AUD",
    "kind": "big_move",
@@ -25034,38 +25057,31 @@
    "kind": "big_move",
    "change_pct": -1.6,
    "message": "EUR is 1.60% weaker against INR over the last 5 trading days (now ₹99.14)."
-  },
-  {
-   "date": "2026-12-14",
-   "currency": "EUR",
-   "kind": "low",
-   "change_pct": null,
-   "message": "EUR/INR hit a 52-week low: ₹99.14."
   }
  ],
  "quality": {
-  "rows": 6132,
+  "rows": 6136,
   "flags": [],
   "per_currency": {
    "USD": {
-    "rows": 1533,
+    "rows": 1534,
     "first": "2020-12-31",
-    "last": "2026-12-23"
+    "last": "2026-12-24"
    },
    "GBP": {
-    "rows": 1533,
+    "rows": 1534,
     "first": "2020-12-31",
-    "last": "2026-12-23"
+    "last": "2026-12-24"
    },
    "AUD": {
-    "rows": 1533,
+    "rows": 1534,
     "first": "2020-12-31",
-    "last": "2026-12-23"
+    "last": "2026-12-24"
    },
    "EUR": {
-    "rows": 1533,
+    "rows": 1534,
     "first": "2020-12-31",
-    "last": "2026-12-23"
+    "last": "2026-12-24"
    }
   },
   "issues": []
