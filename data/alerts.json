@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-28",
+  "currency": "AUD",
+  "kind": "big_move",
+  "change_pct": 1.79,
+  "message": "AUD is 1.79% stronger against INR over the last 5 trading days (now ₹60.78)."
+ },
+ {
   "date": "2026-12-24",
   "currency": "AUD",
   "kind": "big_move",
